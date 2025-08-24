@@ -1,0 +1,7 @@
+{% if user.is_authenticated %}
+  {% if is_registered %}
+    <a href="{% url 'event-unregister' object.pk %}">Unregister</a>
+  {% else %}
+    <a href="{% url 'event-register' object.pk %}">Register</a>
+  {% endif %}
+{% endif %}
